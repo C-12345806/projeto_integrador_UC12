@@ -1,0 +1,453 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: #ffffff;
+}
+
+/* APLICATIVO */
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+}
+
+/* CABEÇALHO */
+
+.header {
+    width: 100%;
+    height: 212px;
+    min-height: 212px;
+    background: #6500ce;
+    display: flex;
+    align-items: center;
+    padding: 30px 5%;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin-top: 30px;
+}
+
+.profile h1 {
+    color: white;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+/* FOTO */
+
+.avatar {
+    width: 66px;
+    height: 66px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.avatar svg {
+    width: 57px;
+    height: 57px;
+    margin-top: 9px;
+}
+
+/* CONTEÚDO */
+
+.content {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    background: white;
+    border-radius: 20px 20px 0 0;
+    padding: 30px 5% 35px;
+}
+
+/* TÍTULO */
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.heading-icon {
+    width: 45px;
+    height: 45px;
+    background: #f1e7ff;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading-icon svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #7130ff;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.page-heading h2 {
+    color: #6500ce;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.page-heading p {
+    color: #888;
+    font-size: 13px;
+}
+
+/* SEÇÕES */
+
+.settings-section {
+    width: 100%;
+    margin-bottom: 28px;
+}
+
+.section-title {
+    color: #6500ce;
+    font-size: 17px;
+    margin-bottom: 13px;
+}
+
+/* CARTÕES */
+
+.settings-card {
+    width: 100%;
+    min-height: 78px;
+    background: #faf7ff;
+    border: 1px solid #eee3ff;
+    border-radius: 12px;
+    padding: 13px 17px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+    text-align: left;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+.settings-card:hover {
+    background: #f3eaff;
+    transform: translateY(-2px);
+}
+
+.setting-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    background: #eee2ff;
+    color: #7130ff;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.setting-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.setting-info h4 {
+    color: #29212f;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.setting-info p {
+    color: #888;
+    font-size: 12px;
+}
+
+.arrow {
+    color: #6500ce;
+    font-size: 28px;
+}
+
+/* LINKS */
+
+.link-card {
+    text-decoration: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+button.link-card {
+    font-family: inherit;
+}
+
+/* INTERRUPTORES */
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 25px;
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #ccc;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #7130ff;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(21px);
+}
+
+.switch input:focus-visible + .slider {
+    outline: 3px solid #c9a8ff;
+    outline-offset: 3px;
+}
+
+/* VERSÃO */
+
+.version {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+/* MENU INFERIOR */
+
+.bottom-nav {
+    width: 100%;
+    height: 90px;
+    min-height: 90px;
+    background: white;
+    box-shadow: 0 -3px 9px #0003;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+}
+
+.nav-item {
+    flex: 1;
+    height: 100%;
+    border: none;
+    background: transparent;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: #858585;
+    cursor: pointer;
+}
+
+.nav-item svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.nav-item span {
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.nav-item:hover {
+    color: #6500ce;
+}
+
+/* AVISO */
+
+.toast {
+    position: fixed;
+    bottom: 105px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #6500ce;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 25px;
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 20;
+    text-align: center;
+    max-width: 90%;
+}
+
+.toast.show {
+    opacity: 1;
+}
+
+/* MODO ESCURO */
+
+body.dark-mode {
+    background: #17121f;
+}
+
+body.dark-mode .content,
+body.dark-mode .bottom-nav {
+    background: #17121f;
+}
+
+body.dark-mode .settings-card {
+    background: #282033;
+    border-color: #493565;
+}
+
+body.dark-mode .setting-info h4,
+body.dark-mode .section-title {
+    color: #ffffff;
+}
+
+body.dark-mode .setting-info p,
+body.dark-mode .page-heading p {
+    color: #c0b5cd;
+}
+
+body.dark-mode .page-heading h2 {
+    color: #c59aff;
+}
+
+body.dark-mode .version {
+    color: #b5a9c3;
+}
+
+body.dark-mode .nav-item {
+    color: #b5a9c3;
+}
+
+body.dark-mode .nav-item:hover {
+    color: #c59aff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding-left: 25px;
+    }
+
+    .content {
+        padding: 25px 20px 35px;
+    }
+
+    .profile {
+        gap: 20px;
+    }
+
+    .page-heading h2 {
+        font-size: 19px;
+    }
+
+    .page-heading p {
+        font-size: 12px;
+    }
+
+    .settings-card {
+        padding: 12px;
+        gap: 11px;
+    }
+
+    .setting-info h4 {
+        font-size: 14px;
+    }
+
+    .setting-info p {
+        font-size: 11px;
+    }
+
+    .bottom-nav {
+        height: 85px;
+        min-height: 85px;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .setting-icon {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        font-size: 21px;
+    }
+
+    .settings-card {
+        gap: 8px;
+    }
+
+    .switch {
+        width: 42px;
+    }
+
+    .switch input:checked + .slider::before {
+        transform: translateX(17px);
+    }
+
+}

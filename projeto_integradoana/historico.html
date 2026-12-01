@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ParkTime | Histórico de Visitas</title>
+
+    <link rel="stylesheet" href="css/style historico.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- CABEÇALHO -->
+        <header class="header">
+
+            <div class="profile">
+
+                <div class="avatar">
+                    <svg viewBox="0 0 60 60">
+                        <circle cx="30" cy="19" r="12" fill="#8045F5"/>
+                        <path d="M8 55 C8 39 18 31 30 31 C42 31 52 39 52 55"
+                              fill="#8045F5"/>
+                    </svg>
+                </div>
+
+                <h1>Ana Souza</h1>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTEÚDO -->
+        <section class="content">
+
+            <div class="page-heading">
+
+                <div class="heading-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 7v5l3 2"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h2>Histórico de visitas</h2>
+                    <p>Acompanhe suas experiências no ParkTime.</p>
+                </div>
+
+            </div>
+
+
+            <!-- RESUMO -->
+            <div class="history-summary">
+
+                <div>
+                    <span class="summary-number" id="totalVisits">3</span>
+                    <p>Visitas registradas</p>
+                </div>
+
+                <div class="summary-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 7v5l3 2"/>
+                    </svg>
+                </div>
+
+            </div>
+
+
+            <!-- LISTA DE VISITAS -->
+            <div class="history-section">
+
+                <div class="section-title">
+                    <h3>Minhas visitas</h3>
+                </div>
+
+
+                <!-- FILTROS -->
+                <div class="filters">
+
+                    <button class="filter-btn active" data-filter="todas">
+                        Todas
+                    </button>
+
+                    <button class="filter-btn" data-filter="concluida">
+                        Concluídas
+                    </button>
+
+                    <button class="filter-btn" data-filter="cancelada">
+                        Canceladas
+                    </button>
+
+                </div>
+
+
+                <!-- VISITAS -->
+                <div class="history-list" id="historyList">
+
+                    <article class="visit-card" data-status="concluida">
+
+                        <div class="visit-icon">🎡</div>
+
+                        <div class="visit-info">
+
+                            <h4>Parque Aventura</h4>
+
+                            <p class="visit-date">
+                                15 de novembro de 2026
+                            </p>
+
+                            <span class="status completed">
+                                Visita concluída
+                            </span>
+
+                        </div>
+
+                        <span class="visit-arrow">›</span>
+
+                    </article>
+
+
+                    <article class="visit-card" data-status="concluida">
+
+                        <div class="visit-icon">🎢</div>
+
+                        <div class="visit-info">
+
+                            <h4>Parque de Diversões</h4>
+
+                            <p class="visit-date">
+                                28 de outubro de 2026
+                            </p>
+
+                            <span class="status completed">
+                                Visita concluída
+                            </span>
+
+                        </div>
+
+                        <span class="visit-arrow">›</span>
+
+                    </article>
+
+
+                    <article class="visit-card" data-status="cancelada">
+
+                        <div class="visit-icon">🌊</div>
+
+                        <div class="visit-info">
+
+                            <h4>Parque Aquático</h4>
+
+                            <p class="visit-date">
+                                10 de outubro de 2026
+                            </p>
+
+                            <span class="status canceled">
+                                Visita cancelada
+                            </span>
+
+                        </div>
+
+                        <span class="visit-arrow">›</span>
+
+                    </article>
+
+                </div>
+
+
+                <!-- MENSAGEM QUANDO NÃO HOUVER VISITAS -->
+                <div class="empty-message" id="emptyMessage">
+
+                    <span>♡</span>
+
+                    <h3>Nenhuma visita encontrada</h3>
+
+                    <p>Não existem visitas nessa categoria.</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MENSAGEM FINAL -->
+            <div class="history-footer">
+                <span>♡</span>
+                <p>Continue aproveitando o ParkTime!</p>
+            </div>
+
+        </section>
+
+
+        <!-- MENU INFERIOR -->
+        <nav class="bottom-nav">
+
+            <button class="nav-item" id="backBtn">
+
+                <svg viewBox="0 0 32 32">
+                    <path d="M25 16H7M14 9l-7 7 7 7"/>
+                </svg>
+
+                <span>Voltar</span>
+
+            </button>
+
+
+            <a href="inicio.html" class="nav-item">
+
+                <svg viewBox="0 0 32 32">
+                    <path d="M3 14L16 4l13 10"/>
+                    <path d="M7 12v16h18V12"/>
+                </svg>
+
+                <span>Início</span>
+
+            </a>
+
+
+            <a href="perfil.html" class="nav-item">
+
+                <svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="9" r="6"/>
+                    <path d="M4 27c0-7 5-11 12-11s12 4 12 11c0 2-2 3-4 3H8c-2 0-4-1-4-3z"/>
+                </svg>
+
+                <span>Perfil</span>
+
+            </a>
+
+        </nav>
+
+    </main>
+
+    <script src="js/script historico.js"></script>
+
+</body>
+</html>

@@ -4,105 +4,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>ParkTime - Perfil</title>
-
+    <title>ParkTime | Meu Perfil</title>
     <link rel="stylesheet" href="css/style perfil.css">
 </head>
-
 <body>
 
-    <div class="app">
+    <main class="app">
 
-        <!-- CABEÇALHO -->
         <header class="header">
-
             <div class="profile">
+                <div class="avatar">
+                    <svg viewBox="0 0 60 60">
+                        <circle cx="30" cy="19" r="12" fill="#8045F5"/>
+                        <path d="M8 55 C8 39 18 31 30 31 C42 31 52 39 52 55"
+                              fill="#8045F5"/>
+                    </svg>
+                </div>
 
-                <div class="avatar"></div>
+                <h1>Ana Souza</h1>
+            </div>
+        </header>
 
-                <h2>Ana Souza</h2>
+        <section class="content">
+
+            <div class="menu">
+
+                <a href="historico.html" class="menu-item">
+                    <span class="menu-icon">◷</span>
+                    <span>Histórico de visitas</span>
+                    <span class="arrow">›</span>
+                </a>
+
+                <a href="configuracoes.html" class="menu-item">
+                    <span class="menu-icon">⚙</span>
+                    <span>Configurações</span>
+                    <span class="arrow">›</span>
+                </a>
+
+                <a href="ajuda.html
+                
+                
+                " class="menu-item">
+                    <span class="menu-icon">ⓘ</span>
+                    <span>Ajuda</span>
+                    <span class="arrow">›</span>
+                </a>
 
             </div>
 
-        </header>
-
-        <!-- CONTEÚDO BRANCO -->
-        <main class="content">
-
-            <nav class="menu">
-
-                <a href="#" class="menu-item" data-page="historico">
-
-                    <div class="menu-icon">
-                        <svg viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="9"/>
-                            <path d="M12 7v5l-3 2"/>
-                            <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
-                        </svg>
-                    </div>
-
-                    <span>Histórico de visitas</span>
-
-                    <b class="arrow">›</b>
-
-                </a>
-
-                <a href="#" class="menu-item" data-page="configuracoes">
-
-                    <div class="menu-icon">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M12 3v2M12 19v2M3 12h2M19 12h2"/>
-                            <circle cx="12" cy="12" r="8"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </div>
-
-                    <span>Configurações</span>
-
-                    <b class="arrow">›</b>
-
-                </a>
-
-                <a href="#" class="menu-item" data-page="ajuda">
-
-                    <div class="menu-icon">
-                        <svg viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="9"/>
-                            <path d="M12 11v5"/>
-                            <path d="M12 7h.01"/>
-                        </svg>
-                    </div>
-
-                    <span>Ajuda</span>
-
-                    <b class="arrow">›</b>
-
-                </a>
-
-            </nav>
-
-            <!-- MENSAGEM -->
-            <section class="promo">
-
-                <div class="heart">
-                    <svg viewBox="0 0 24 24">
-                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/>
-                    </svg>
-                </div>
+            <div class="message">
+                <svg class="heart" viewBox="0 0 24 24">
+                    <path d="M20.8 8.8c0 4.2-8.8 10.1-8.8 10.1S3.2 13 3.2 8.8a4.5 4.5 0 0 1 8.8-1.3 4.5 4.5 0 0 1 8.8 1.3z"/>
+                </svg>
 
                 <p>
                     Aproveite o ParkTime<br>
                     e tenha um dia incrível!
                 </p>
+            </div>
 
-            </section>
+        </section>
 
-        </main>
+        <nav class="bottom-nav">
 
-    </div>
+            <button class="nav-item" id="backBtn">
+                <span class="nav-icon">←</span>
+                <span>Voltar</span>
+            </button>
+
+            <a href="inicio.html" class="nav-item">
+                <span class="nav-icon">⌂</span>
+                <span>Início</span>
+            </a>
+
+            <a href="perfil.html" class="nav-item active">
+                <span class="nav-icon">♙</span>
+                <span>Perfil</span>
+            </a>
+
+        </nav>
+
+    </main>
 
     <script src="js/script perfil.js"></script>
-
 </body>
 </html>

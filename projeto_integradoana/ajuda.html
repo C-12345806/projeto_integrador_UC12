@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ParkTime | Ajuda</title>
+
+    <link rel="stylesheet" href="css/style ajuda.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- CABEÇALHO -->
+        <header class="header">
+
+            <div class="profile">
+
+                <div class="avatar">
+                    <svg viewBox="0 0 60 60">
+                        <circle cx="30" cy="19" r="12" fill="#8045F5"/>
+                        <path d="M8 55 C8 39 18 31 30 31 C42 31 52 39 52 55"
+                              fill="#8045F5"/>
+                    </svg>
+                </div>
+
+                <h1>Ana Souza</h1>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTEÚDO -->
+        <section class="content">
+
+            <!-- TÍTULO -->
+            <div class="page-heading">
+
+                <div class="heading-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-1.2 1-1.7 1.4-1.7 3"/>
+                        <path d="M12 17h.01"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h2>Central de Ajuda</h2>
+                    <p>Estamos aqui para ajudar você!</p>
+                </div>
+
+            </div>
+
+
+            <!-- BANNER -->
+            <div class="help-banner">
+
+                <div class="banner-text">
+                    <h3>Como podemos ajudar?</h3>
+                    <p>Encontre respostas para suas dúvidas sobre o ParkTime.</p>
+                </div>
+
+                <div class="banner-icon">♡</div>
+
+            </div>
+
+
+            <!-- PESQUISA -->
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Pesquise sua dúvida..."
+                    autocomplete="off"
+                >
+
+                <button id="clearSearch" aria-label="Limpar pesquisa">
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- CATEGORIAS -->
+            <div class="help-categories">
+
+                <h3>Como podemos ajudar?</h3>
+
+                <div class="category-list">
+
+                    <button class="category-card" data-category="conta">
+                        <span>♙</span>
+                        <p>Minha conta</p>
+                    </button>
+
+                    <button class="category-card" data-category="visitas">
+                        <span>◷</span>
+                        <p>Visitas</p>
+                    </button>
+
+                    <button class="category-card" data-category="app">
+                        <span>⚙</span>
+                        <p>Aplicativo</p>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PERGUNTAS FREQUENTES -->
+            <div class="faq-section">
+
+                <div class="section-heading">
+                    <h3>Perguntas frequentes</h3>
+                    <span>FAQ</span>
+                </div>
+
+
+                <!-- PERGUNTA 1 -->
+                <div class="faq-item" data-category="conta">
+
+                    <button class="faq-question">
+                        <span>Como posso atualizar meus dados?</span>
+                        <span class="faq-arrow">⌄</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Acesse a área de configurações para consultar
+                            as opções disponíveis para sua conta.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- PERGUNTA 2 -->
+                <div class="faq-item" data-category="conta">
+
+                    <button class="faq-question">
+                        <span>Como proteger minha conta?</span>
+                        <span class="faq-arrow">⌄</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Utilize as opções de privacidade disponíveis
+                            nas configurações do ParkTime.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- PERGUNTA 3 -->
+                <div class="faq-item" data-category="visitas">
+
+                    <button class="faq-question">
+                        <span>Onde encontro minhas visitas anteriores?</span>
+                        <span class="faq-arrow">⌄</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Entre no seu perfil e selecione
+                            Histórico de visitas para consultar seus registros.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- PERGUNTA 4 -->
+                <div class="faq-item" data-category="visitas">
+
+                    <button class="faq-question">
+                        <span>Como vejo o status de uma visita?</span>
+                        <span class="faq-arrow">⌄</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Na página de histórico, os registros apresentam
+                            o status de cada visita, como concluída ou cancelada.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- PERGUNTA 5 -->
+                <div class="faq-item" data-category="app">
+
+                    <button class="faq-question">
+                        <span>Como ativar as notificações?</span>
+                        <span class="faq-arrow">⌄</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Acesse Configurações e ative o botão
+                            de notificações.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- PERGUNTA 6 -->
+                <div class="faq-item" data-category="app">
+
+                    <button class="faq-question">
+                        <span>Como ativar o modo escuro?</span>
+                        <span class="faq-arrow">⌄</span>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Vá até Configurações e ative a opção
+                            Modo escuro.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- MENSAGEM SEM RESULTADOS -->
+                <div class="no-results" id="noResults">
+                    <span>⌕</span>
+                    <h3>Nenhuma dúvida encontrada</h3>
+                    <p>Tente pesquisar por outra palavra.</p>
+                </div>
+
+            </div>
+
+
+            <!-- CONTATO -->
+            <div class="contact-section">
+
+                <div class="contact-icon">♡</div>
+
+                <h3>Ainda precisa de ajuda?</h3>
+
+                <p>
+                    Não encontrou o que procurava?
+                    Consulte nossa equipe de suporte.
+                </p>
+
+                <button id="contactBtn" class="contact-button">
+                    Entrar em contato
+                </button>
+
+            </div>
+
+
+            <!-- RODAPÉ -->
+            <div class="help-footer">
+                ParkTime • Estamos aqui por você!
+            </div>
+
+        </section>
+
+
+        <!-- NAVEGAÇÃO INFERIOR -->
+        <nav class="bottom-nav">
+
+            <button class="nav-item" id="backBtn">
+
+                <svg viewBox="0 0 32 32">
+                    <path d="M25 16H7M14 9l-7 7 7 7"/>
+                </svg>
+
+                <span>Voltar</span>
+
+            </button>
+
+
+            <a href="inicio.html" class="nav-item">
+
+                <svg viewBox="0 0 32 32">
+                    <path d="M3 14L16 4l13 10"/>
+                    <path d="M7 12v16h18V12"/>
+                </svg>
+
+                <span>Início</span>
+
+            </a>
+
+
+            <a href="perfil.html" class="nav-item">
+
+                <svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="9" r="6"/>
+                    <path d="M4 27c0-7 5-11 12-11s12 4 12 11c0 2-2 3-4 3H8c-2 0-4-1-4-3z"/>
+                </svg>
+
+                <span>Perfil</span>
+
+            </a>
+
+        </nav>
+
+    </main>
+
+
+    <!-- AVISO -->
+    <div class="toast" id="toast"></div>
+
+
+    <script src="js/script  ajuda.js"></script>
+
+</body>
+</html>

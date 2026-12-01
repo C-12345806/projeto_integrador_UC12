@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ParkTime | Configurações</title>
+
+    <link rel="stylesheet" href="css/style configuracoes.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- CABEÇALHO -->
+        <header class="header">
+
+            <div class="profile">
+
+                <div class="avatar">
+                    <svg viewBox="0 0 60 60">
+                        <circle cx="30" cy="19" r="12" fill="#8045F5"/>
+                        <path d="M8 55 C8 39 18 31 30 31 C42 31 52 39 52 55"
+                              fill="#8045F5"/>
+                    </svg>
+                </div>
+
+                <h1>Ana Souza</h1>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <section class="content">
+
+            <!-- TÍTULO -->
+            <div class="page-heading">
+
+                <div class="heading-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.7 1.7-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2h-2.4v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L8 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H6.7v-2.4h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L8 8.6l1.7-1.7.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5v-.2h2.4v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1 1.7 1.7-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.2V14h-.2a1.7 1.7 0 0 0-1.5 1z"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h2>Configurações</h2>
+                    <p>Personalize sua experiência no ParkTime.</p>
+                </div>
+
+            </div>
+
+
+            <!-- CONTA -->
+            <div class="settings-section">
+
+                <h3 class="section-title">Minha conta</h3>
+
+                <div class="settings-card account-card">
+
+                    <div class="setting-icon">♙</div>
+
+                    <div class="setting-info">
+                        <h4>Ana Souza</h4>
+                        <p>Informações do seu perfil</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PREFERÊNCIAS -->
+            <div class="settings-section">
+
+                <h3 class="section-title">Preferências</h3>
+
+                <!-- NOTIFICAÇÕES -->
+                <div class="settings-card">
+
+                    <div class="setting-icon">♧</div>
+
+                    <div class="setting-info">
+                        <h4>Notificações</h4>
+                        <p>Receber avisos do ParkTime</p>
+                    </div>
+
+                    <label class="switch">
+                        <input type="checkbox" id="notifications" checked>
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+
+                <!-- PRIVACIDADE -->
+                <div class="settings-card">
+
+                    <div class="setting-icon">♧</div>
+
+                    <div class="setting-info">
+                        <h4>Privacidade</h4>
+                        <p>Manter perfil privado</p>
+                    </div>
+
+                    <label class="switch">
+                        <input type="checkbox" id="privacy">
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+
+                <!-- APARÊNCIA -->
+                <div class="settings-card">
+
+                    <div class="setting-icon">☼</div>
+
+                    <div class="setting-info">
+                        <h4>Modo escuro</h4>
+                        <p>Alterar aparência do aplicativo</p>
+                    </div>
+
+                    <label class="switch">
+                        <input type="checkbox" id="darkMode">
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- OUTRAS OPÇÕES -->
+            <div class="settings-section">
+
+                <h3 class="section-title">Outras opções</h3>
+
+                <a href="historico.html" class="settings-card link-card">
+
+                    <div class="setting-icon">◷</div>
+
+                    <div class="setting-info">
+                        <h4>Histórico de visitas</h4>
+                        <p>Consulte suas visitas anteriores</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </a>
+
+                <button class="settings-card link-card" id="aboutBtn">
+
+                    <div class="setting-icon">ⓘ</div>
+
+                    <div class="setting-info">
+                        <h4>Sobre o ParkTime</h4>
+                        <p>Informações sobre o aplicativo</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- VERSÃO -->
+            <div class="version">
+                ParkTime • Versão 1.0
+            </div>
+
+
+        </section>
+
+
+        <!-- NAVEGAÇÃO INFERIOR -->
+        <nav class="bottom-nav">
+
+            <button class="nav-item" id="backBtn">
+
+                <svg viewBox="0 0 32 32">
+                    <path d="M25 16H7M14 9l-7 7 7 7"/>
+                </svg>
+
+                <span>Voltar</span>
+
+            </button>
+
+
+            <a href="inicio.html" class="nav-item">
+
+                <svg viewBox="0 0 32 32">
+                    <path d="M3 14L16 4l13 10"/>
+                    <path d="M7 12v16h18V12"/>
+                </svg>
+
+                <span>Início</span>
+
+            </a>
+
+
+            <a href="perfil.html" class="nav-item">
+
+                <svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="9" r="6"/>
+                    <path d="M4 27c0-7 5-11 12-11s12 4 12 11c0 2-2 3-4 3H8c-2 0-4-1-4-3z"/>
+                </svg>
+
+                <span>Perfil</span>
+
+            </a>
+
+        </nav>
+
+    </main>
+
+
+    <!-- AVISO -->
+    <div class="toast" id="toast"></div>
+
+
+    <script src="js/script configuracoes.js"></script>
+
+</body>
+</html>
