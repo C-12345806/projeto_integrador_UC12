@@ -1,0 +1,382 @@
+/* CSS ATRAÇOES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+/* PÁGINA OCUPANDO A TELA TODA */
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+}
+
+/* CONTEÚDO */
+
+.content {
+    flex: 1;
+    width: 100%;
+    padding: 65px 7% 50px;
+}
+
+/* TÍTULO */
+
+.header {
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+/* FILTROS */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.filter {
+    border: none;
+    border-radius: 7px;
+    padding: 6px 20px;
+
+    background: #d5aaff;
+    color: #111;
+
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filter:hover {
+    background: #bd83ff;
+}
+
+.filter.active {
+    background: #a13df4;
+    color: white;
+}
+
+/* LISTA DE ATRAÇÕES */
+
+.attractions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+}
+
+/* CARTÕES */
+
+.attraction-card {
+    width: 100%;
+    min-height: 203px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 60px 50px;
+
+    background: white;
+    border-radius: 18px;
+
+    box-shadow: 0 7px 18px rgba(0, 0, 0, .18);
+
+    transition: .3s;
+}
+
+.attraction-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, .2);
+}
+
+/* IMAGENS */
+
+.attraction-image {
+    width: 211px;
+    height: 142px;
+
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+/* INFORMAÇÕES */
+
+.attraction-info {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.attraction-info h2 {
+    font-size: 16px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.category {
+    color: #666;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 3px 0 10px;
+}
+
+.duration {
+    display: inline-block;
+    min-width: 90px;
+    padding: 3px 12px;
+
+    border-radius: 6px;
+    background: #a13df4;
+
+    color: #111;
+    font-size: 13px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* SETA */
+
+.details-btn {
+    border: none;
+    background: transparent;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    cursor: pointer;
+    padding: 0 8px;
+}
+
+.details-btn:hover {
+    color: #a13df4;
+}
+
+/* MENSAGEM VAZIA */
+
+.empty-message {
+    text-align: center;
+    margin-top: 30px;
+    color: #666;
+}
+
+/* MENU INFERIOR */
+
+.bottom-menu {
+    width: 100%;
+    min-height: 95px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18%;
+
+    background: white;
+
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, .15);
+
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    color: #777;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-style: italic;
+    transition: .2s;
+}
+
+.menu-item:hover {
+    color: #a13df4;
+}
+
+.menu-icon {
+    font-size: 38px;
+    line-height: 1.1;
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    z-index: 20;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    background: rgba(0, 0, 0, .55);
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+    border-radius: 20px;
+
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+}
+
+.modal-content h2 {
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.close-modal {
+    position: absolute;
+    top: 8px;
+    right: 15px;
+
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-button {
+    margin-top: 22px;
+    padding: 10px 35px;
+
+    border: none;
+    border-radius: 20px;
+
+    color: white;
+    background: #a13df4;
+    cursor: pointer;
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+
+    .content {
+        padding: 45px 5%;
+    }
+
+    .attractions {
+        grid-template-columns: 1fr;
+    }
+
+    .attraction-card {
+        max-width: 100%;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 500px) {
+
+    .content {
+        padding: 35px 16px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .filters {
+        gap: 8px;
+        justify-content: space-between;
+    }
+
+    .filter {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    .attractions {
+        gap: 20px;
+    }
+
+    .attraction-card {
+        min-height: 95px;
+        gap: 9px;
+        padding: 9px;
+    }
+
+    .attraction-image {
+        width: 95px;
+        height: 70px;
+    }
+
+    .attraction-info h2 {
+        font-size: 12px;
+    }
+
+    .category {
+        font-size: 12px;
+        margin-bottom: 7px;
+    }
+
+    .duration {
+        min-width: 70px;
+        font-size: 11px;
+    }
+
+    .details-btn {
+        font-size: 25px;
+    }
+
+    .bottom-menu {
+        min-height: 80px;
+        gap: 15%;
+    }
+
+    .menu-icon {
+        font-size: 30px;
+    }
+}

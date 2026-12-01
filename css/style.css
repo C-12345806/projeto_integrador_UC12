@@ -1,0 +1,388 @@
+
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    font-family: 'Poppins', sans-serif;
+    background-color: #eeeeee;
+}
+
+/* PÁGINA */
+
+.pagina {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 100vh;
+    min-height: 100svh;
+    margin: 0 auto;
+
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+    padding-bottom: 0;
+}
+
+/* IMAGEM DE FUNDO */
+
+.imagem-topo {
+    width: 100%;
+    height: clamp(190px, 35vw, 430px);
+    flex-shrink: 0;
+
+    background-image: url("../imagens/montanha.webp");
+    background-size: cover;
+    background-position: center 43%;
+    background-repeat: no-repeat;
+}
+
+/* CARD */
+
+.card-atracao {
+    width: 100%;
+    flex: 1;
+
+    position: relative;
+
+    margin-top: -25px;
+
+    padding: clamp(17px, 3vw, 40px);
+
+    background-color: white;
+
+    border-radius: 20px 20px 0 0;
+
+    box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* TÍTULO */
+
+.titulo h1 {
+    font-size: clamp(18px, 2.5vw, 28px);
+    font-weight: 800;
+    color: #111;
+}
+
+.titulo h2 {
+    font-size: clamp(14px, 1.8vw, 19px);
+    font-style: italic;
+    color: #777;
+    font-weight: 600;
+}
+
+/* TEMPO DE ESPERA */
+
+.tempo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    width: fit-content;
+
+    background-color: #a500ff;
+    color: white;
+
+    padding: 5px 11px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    margin-top: 22px;
+}
+
+.legenda {
+    font-size: 11px;
+    font-weight: 600;
+    font-style: italic;
+    color: #555;
+
+    margin-top: 5px;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-top: 28px;
+}
+
+.informacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.informacao i {
+    color: #69508d;
+    font-size: clamp(15px, 2vw, 22px);
+}
+
+.informacao div {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.informacao strong {
+    font-size: clamp(9px, 1.2vw, 13px);
+}
+
+.informacao span {
+    font-size: clamp(9px, 1.1vw, 12px);
+    font-weight: 600;
+}
+
+/* DESCRIÇÃO */
+
+.descricao {
+    width: 100%;
+    max-width: 850px;
+
+    font-size: clamp(11px, 1.3vw, 14px);
+    line-height: 1.5;
+    font-style: italic;
+    color: #333;
+
+    margin-top: 23px;
+}
+
+/* AGENDAMENTO */
+
+.agendamento {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.agendamento i {
+    color: #6810bb;
+    font-size: 22px;
+}
+
+.agendamento div {
+    display: flex;
+    flex-direction: column;
+}
+
+.agendamento strong {
+    font-size: 11px;
+}
+
+.agendamento span {
+    font-size: 9px;
+}
+
+/* BOTÃO */
+
+.btn-horarios {
+    display: block;
+
+    width: min(70%, 320px);
+    min-height: 40px;
+
+    margin: 20px auto 0;
+
+    border: none;
+    border-radius: 9px;
+
+    background-color: #7600d9;
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-horarios:hover {
+    background-color: #5700a5;
+}
+
+/* MENU INFERIOR */
+
+.menu-inferior {
+    width: 100%;
+    min-height: 68px;
+
+    margin-top: auto;
+
+    background-color: white;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    border-top: 1px solid #ddd;
+
+    box-shadow: 0 -2px 7px rgba(0, 0, 0, 0.10);
+
+    position: sticky;
+    bottom: 0;
+
+    z-index: 10;
+}
+
+.item-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+
+    color: #888;
+    text-decoration: none;
+
+    font-family: 'Poppins', sans-serif;
+
+    border: none;
+    background: none;
+
+    cursor: pointer;
+}
+
+.item-menu i {
+    font-size: 22px;
+}
+
+.item-menu span {
+    font-size: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .pagina {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .imagem-topo {
+        height: 190px;
+    }
+
+    .card-atracao {
+        padding: 15px 17px 30px;
+        margin-top: -25px;
+    }
+
+    .informacoes {
+        gap: 8px;
+    }
+
+    .descricao {
+        font-size: 11px;
+    }
+
+    .btn-horarios {
+        width: 70%;
+    }
+
+    .menu-inferior {
+        min-height: 65px;
+    }
+}
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .pagina {
+        max-width: 850px;
+    }
+
+    .imagem-topo {
+        height: 320px;
+    }
+
+    .card-atracao {
+        padding: 30px 40px;
+    }
+
+    .informacoes {
+        max-width: 650px;
+    }
+
+    .menu-inferior {
+        min-height: 75px;
+    }
+}
+
+/* DESKTOP */
+
+@media (min-width: 1025px) {
+
+    body {
+        background-color: #eeeeee;
+    }
+
+    .pagina {
+        max-width: 1100px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.12);
+    }
+
+    .imagem-topo {
+        height: 430px;
+    }
+
+    .card-atracao {
+        padding: 35px 55px 40px;
+        margin-top: -35px;
+    }
+
+    .informacoes {
+        max-width: 700px;
+        margin-top: 35px;
+    }
+
+    .descricao {
+        margin-top: 30px;
+    }
+
+    .agendamento {
+        margin-top: 30px;
+    }
+
+    .btn-horarios {
+        min-height: 48px;
+        font-size: 14px;
+    }
+
+    .menu-inferior {
+        min-height: 80px;
+    }
+
+    .item-menu i {
+        font-size: 25px;
+    }
+
+    .item-menu span {
+        font-size: 11px;
+    }
+}
